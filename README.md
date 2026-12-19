@@ -1,4 +1,3 @@
-<!-- fallback_CryptoNFTHub_20261219221339_33052 -->
 
 # CryptoNFTHub
 
